@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumidor de API - JSONPlaceholder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Consumidor de API JSONPlaceholder</h1>
+            <p>Busque e exiba informações de usuários usando a API JSONPlaceholder</p>
+        </header>
+
+        <section class="controls">
+            <button id="buscar-btn" class="btn-buscar">Buscar Usuários</button>
+            <div id="loading" class="loading hidden">Carregando...</div>
+        </section>
+
+        <section class="results">
+            <div id="error-message" class="error-message hidden"></div>
+            <div id="results-container" class="results-container"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
